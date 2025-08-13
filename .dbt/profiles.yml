@@ -1,0 +1,23 @@
+dbt_project:
+  outputs:
+    dev:
+      account: your_snowflake_account_locator
+      database: dbt_hol_2025_dev
+      password: your_snowflake_user_password
+      role: dbt_hol_role_dev
+      schema: public
+      threads: 100
+      type: snowflake
+      user: dbt_user
+      warehouse: vwh_dbt_hol_dev
+    prod:
+      account: your_snowflake_account_locator
+      database: dbt_hol_2025_prod
+      password: your_snowflake_user_password
+      role: dbt_hol_role_prod
+      schema: public
+      threads: 100
+      type: snowflake
+      user: dbt_user
+      warehouse: vwh_dbt_hol_prod
+  target: dev
